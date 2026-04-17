@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "GuardGuard",
+    "slug": "guardguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../../guardguard_logo_1776349377960.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "../../guardguard_logo_1776349377960.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "id.guardguard.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "../../guardguard_logo_1776349377960.png",
+        "backgroundColor": "#0F172A"
+      },
+      "package": "id.guardguard.app",
+      "versionCode": 1,
+      "intentFilters": [
+        {
+          "action": "android.intent.action.SEND",
+          "data": [
+            {
+              "mimeType": "text/plain"
+            },
+            {
+              "mimeType": "image/*"
+            }
+          ],
+          "category": [
+            "android.intent.category.DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "GuardGuard membutuhkan akses foto untuk menganalisis screenshot penipuan.",
+          "cameraPermission": "GuardGuard membutuhkan akses kamera untuk mengambil foto bukti penipuan."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "GuardGuard membutuhkan lokasi untuk menampilkan alert di kotamu."
+        }
+      ],
+      "expo-asset"
+    ],
+    "scheme": "guardguard",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
